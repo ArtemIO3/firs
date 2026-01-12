@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+
+</head>
+
+<body>
+    <div id ="root"></div>
+    <script type="text/babel">
+    let div = document.getElementById("root");
+
+    const root = ReactDOM.createRoot(div);
+
+    root.render(<div>
+        <h1>Гарри Поттер</h1>
+         <img src="https://s1.livelib.ru/boocover/1010785139/o/b26b/Dzhoan_Rouling__Garri_Potter_i_uznik_Azkabana.jpeg" alt="Гарри Поттер" width="200"></img>
+        <p>Автор: Джоан Роулинг</p>
+        <p>Приключенческая фантастика</p>
+        <p>317 страниц</p>
+        </div>
+    );
+    </script>
+</body>
+</html>
